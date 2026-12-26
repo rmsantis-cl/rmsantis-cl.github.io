@@ -29,6 +29,7 @@
 <li>Message details and account addresses are kept in a local database in your Windows user profile.</li>
 <li>Digests are saved as files on your computer.</li>
 <li>Labels and summaries, if you use them, are kept in the same local database.</li>
+<li>To estimate labels, the same database also keeps how often each sender got each label, the last 100 subjects from each sender, and the sender groups you define.</li>
 <li>Google sign-in tokens are kept in Windows Credential Manager.</li>
 <li>Connections to Google use encryption (HTTPS).</li>
 </ul>
@@ -36,6 +37,7 @@
 <h2>Sharing</h2>
 <p>freshbot does not sell your data or share it with advertisers or data brokers. Unless you turn on labels, it sends your email data to no third party.</p>
 <p>Labels are optional. If you turn them on, freshbot sends the sender, subject, date and preview of the scanned messages to Anthropic's Claude API over an encrypted connection, only to produce your labels and summaries. Messages from senders you mute are not sent. Labels stay off unless you agree, and you can turn them off at any time. Anthropic's handling of data is described in <a href="https://www.anthropic.com/legal/privacy">its privacy policy</a>.</p>
+<p>Jev is a second, separate option. If you turn it on, freshbot first sends the sender, the subject, the sender's group and the label estimated from earlier mail to TypeSafe AI's Jev API over an encrypted connection, only to choose a label. Previews are not sent to TypeSafe, and messages from senders you mute are not sent. Jev stays off unless you agree, and you can turn it off at any time. TypeSafe's handling of data is described in <a href="https://typesafe.ai/legal/privacy-policy">its privacy policy</a>.</p>
 <h2>AI and machine learning</h2>
 <p>freshbot does not use data from Google Workspace APIs to develop, improve or train non-personalized AI or machine learning models.</p>
 <h2>Human access</h2>
