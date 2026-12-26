@@ -23,17 +23,19 @@
 <p>It does not download attachments or full message bodies.</p>
 <h2>How the data is used</h2>
 <p>The data is used only to build your email digest. It is not used for advertising, credit decisions or sale.</p>
+<p>If you turn on labels, the data is also used to give each message a priority, a summary and a deadline.</p>
 <h2>Where the data is stored and how it is protected</h2>
 <ul>
 <li>Message details and account addresses are kept in a local database in your Windows user profile.</li>
 <li>Digests are saved as files on your computer.</li>
+<li>Labels and summaries, if you use them, are kept in the same local database.</li>
 <li>Google sign-in tokens are kept in Windows Credential Manager.</li>
 <li>Connections to Google use encryption (HTTPS).</li>
 </ul>
 <p>freshbot does not add its own encryption to the database or the digests. They are protected by your Windows account and any disk encryption you use.</p>
 <h2>Sharing</h2>
-<p>freshbot does not sell your data or share it with advertisers or data brokers. Today it sends your email data to no third party.</p>
-<p>A planned, optional feature will label and summarize messages. If you turn it on, freshbot will send the sender, subject and preview of the scanned messages to Anthropic's Claude API over an encrypted connection, only to produce your labels and summaries. It stays off unless you agree. Anthropic's handling of data is described in <a href="https://www.anthropic.com/legal/privacy">its privacy policy</a>.</p>
+<p>freshbot does not sell your data or share it with advertisers or data brokers. Unless you turn on labels, it sends your email data to no third party.</p>
+<p>Labels are optional. If you turn them on, freshbot sends the sender, subject, date and preview of the scanned messages to Anthropic's Claude API over an encrypted connection, only to produce your labels and summaries. Messages from senders you mute are not sent. Labels stay off unless you agree, and you can turn them off at any time. Anthropic's handling of data is described in <a href="https://www.anthropic.com/legal/privacy">its privacy policy</a>.</p>
 <h2>AI and machine learning</h2>
 <p>freshbot does not use data from Google Workspace APIs to develop, improve or train non-personalized AI or machine learning models.</p>
 <h2>Human access</h2>
