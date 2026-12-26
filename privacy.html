@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>freshbot privacy policy</title>
+<meta name="description" content="How freshbot accesses, uses, stores, shares and deletes Google user data.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav><a href="/">freshbot</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of service</a></nav>
+<main>
+<h1>freshbot privacy policy</h1>
+<p>Last updated: December 26, 2026</p>
+<p>This policy explains how freshbot, a personal email digest app for Windows, handles Google user data. freshbot runs on your own computer. Its developer operates no server that receives your email.</p>
+<h2>Data freshbot accesses</h2>
+<p>After you sign in and agree, freshbot uses read-only Gmail access (<code>gmail.readonly</code>) to read:</p>
+<ul>
+<li>your Gmail address</li>
+<li>the sender, subject, date and short preview (snippet) of inbox messages in the period you scan</li>
+<li>Gmail's identifier for each of those messages</li>
+</ul>
+<p>It does not download attachments or full message bodies.</p>
+<h2>How the data is used</h2>
+<p>The data is used only to build your email digest. It is not used for advertising, credit decisions or sale.</p>
+<h2>Where the data is stored and how it is protected</h2>
+<ul>
+<li>Message details and account addresses are kept in a local database in your Windows user profile.</li>
+<li>Digests are saved as files on your computer.</li>
+<li>Google sign-in tokens are kept in Windows Credential Manager.</li>
+<li>Connections to Google use encryption (HTTPS).</li>
+</ul>
+<p>freshbot does not add its own encryption to the database or the digests. They are protected by your Windows account and any disk encryption you use.</p>
+<h2>Sharing</h2>
+<p>freshbot does not sell your data or share it with advertisers or data brokers. Today it sends your email data to no third party.</p>
+<p>A planned, optional feature will label and summarize messages. If you turn it on, freshbot will send the sender, subject and preview of the scanned messages to Anthropic's Claude API over an encrypted connection, only to produce your labels and summaries. It stays off unless you agree. Anthropic's handling of data is described in <a href="https://www.anthropic.com/legal/privacy">its privacy policy</a>.</p>
+<h2>AI and machine learning</h2>
+<p>freshbot does not use data from Google Workspace APIs to develop, improve or train non-personalized AI or machine learning models.</p>
+<h2>Human access</h2>
+<p>The developer cannot see your email through freshbot. The data stays on your computer, except as described under Sharing.</p>
+<h2>Retention and deletion</h2>
+<p>Data stays on your computer until you delete it. There is no automatic deletion. To remove everything:</p>
+<ol>
+<li>Remove freshbot's access at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+<li>Delete the folder <code>%LOCALAPPDATA%\freshbot</code>.</li>
+<li>Delete the <code>digests</code> folder where you ran freshbot.</li>
+<li>Delete the freshbot entries in Windows Credential Manager.</li>
+</ol>
+<p>For help with deletion, write to the contact address below.</p>
+<h2>Google's rules</h2>
+<p>freshbot's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Changes</h2>
+<p>If freshbot changes how it uses Google user data, this page will be updated and users will be told and asked to agree before the change applies to their data.</p>
+</main>
+<footer>Contact: <a href="mailto:renato.santis@gmail.com">renato.santis@gmail.com</a></footer>
+</body>
+</html>
