@@ -20,7 +20,7 @@
 </ul>
 <p>An optional feature sorts messages by priority and summarizes them with Anthropic's Claude. It is off until you turn it on.</p>
 <h2>Why it asks for Gmail access</h2>
-<p>freshbot asks for read-only Gmail access (<code>gmail.readonly</code>) because it needs your messages to build the digest. It cannot send, delete, move or change your email.</p>
+<p>freshbot asks for the Gmail permission <code>gmail.modify</code>. It reads your messages to build the digest, and it archives, labels, stars, marks as read or moves to the trash one email when you press the button for that email. Google's permission also allows writing and sending email; freshbot never does that, and it never deletes email permanently.</p>
 <h2>Who it is for</h2>
 <p>freshbot is a non-commercial project for the personal use of its developer. It is not offered to the public.</p>
 <p>Read the <a href="/privacy.html">privacy policy</a> to see how your data is handled.</p>

@@ -11,33 +11,41 @@
 <nav><a href="/">freshbot</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of service</a></nav>
 <main>
 <h1>freshbot privacy policy</h1>
-<p>Last updated: December 26, 2026</p>
+<p>Last updated: December 28, 2026</p>
 <p>This policy explains how freshbot, a personal email digest app for Windows, handles Google user data. freshbot runs on your own computer. Its developer operates no server that receives your email.</p>
 <h2>Data freshbot accesses</h2>
-<p>After you sign in and agree, freshbot uses read-only Gmail access (<code>gmail.readonly</code>) to read:</p>
+<p>After you sign in and agree, freshbot uses the Gmail permission <code>gmail.modify</code> to read:</p>
 <ul>
 <li>your Gmail address</li>
 <li>the sender, subject, date and short preview (snippet) of inbox messages in the period you scan</li>
 <li>Gmail's identifier for each of those messages</li>
+<li>when mail is downloaded to files, which also happens each time you open the freshbot web page: the recipient and reply addresses, Gmail's labels and the headers that mark mailing lists and automatic mail</li>
 </ul>
-<p>It does not download attachments or full message bodies.</p>
+<p>It does not download attachments. It downloads the full text only for the exact sender and subject pairs you list in <code>full-text.txt</code>, next to the database.</p>
+<h2>Changes freshbot makes in your mailbox</h2>
+<p>freshbot changes an email only when you press a button for that email. It can archive it, mark it as read or unread, add or remove a star, move it to or from the trash, or give it a label whose name starts with <code>freshbot</code>. It never sends or writes email, and it never deletes email permanently. Your mail provider empties its trash by its own rules. Each change is recorded in a file on your computer.</p>
 <h2>How the data is used</h2>
-<p>The data is used only to build your email digest. It is not used for advertising, credit decisions or sale.</p>
+<p>The data is used only to build your email digest and to find patterns that sort your mail on your own computer. It is not used for advertising, credit decisions or sale.</p>
 <p>If you turn on labels, the data is also used to give each message a priority, a summary and a deadline.</p>
 <h2>Where the data is stored and how it is protected</h2>
 <ul>
 <li>Message details and account addresses are kept in a local database in your Windows user profile.</li>
 <li>Digests are saved as files on your computer.</li>
+<li>If you use the download command, message details are also saved as files in the <code>temp</code> folder next to the database.</li>
 <li>Labels and summaries, if you use them, are kept in the same local database.</li>
 <li>To estimate labels, the same database also keeps how often each sender got each label, the last 100 subjects from each sender, and the sender groups you define.</li>
+<li>Your comments, reminders and group choices, and the times of your freshbot sign-ins, are kept in files on your computer. A comment also keeps the sender and subject of its email.</li>
+<li>The tags you give to senders are kept in a rules file next to the database.</li>
+<li>The local web page can be opened from other devices on your network, without a password or encryption, while freshbot runs.</li>
 <li>Google sign-in tokens are kept in Windows Credential Manager.</li>
 <li>Connections to Google use encryption (HTTPS).</li>
 </ul>
-<p>freshbot does not add its own encryption to the database or the digests. They are protected by your Windows account and any disk encryption you use.</p>
+<p>freshbot does not add its own encryption to the database, the downloaded files or the digests. They are protected by your Windows account and any disk encryption you use.</p>
 <h2>Sharing</h2>
-<p>freshbot does not sell your data or share it with advertisers or data brokers. Unless you turn on labels, it sends your email data to no third party.</p>
+<p>freshbot does not sell your data or share it with advertisers or data brokers. It sends your email data to a third party only if you turn on labels or press <strong>Classify</strong> or <strong>Ask Jev</strong>, as described here.</p>
 <p>Labels are optional. If you turn them on, freshbot sends the sender, subject, date and preview of the scanned messages to Anthropic's Claude API over an encrypted connection, only to produce your labels and summaries. Messages from senders you mute are not sent. Labels stay off unless you agree, and you can turn them off at any time. Anthropic's handling of data is described in <a href="https://www.anthropic.com/legal/privacy">its privacy policy</a>.</p>
 <p>Jev is a second, separate option. If you turn it on, freshbot first sends the sender, the subject, the sender's group and the label estimated from earlier mail to TypeSafe AI's Jev API over an encrypted connection, only to choose a label. Previews are not sent to TypeSafe, and messages from senders you mute are not sent. Jev stays off unless you agree, and you can turn it off at any time. TypeSafe's handling of data is described in <a href="https://typesafe.ai/legal/privacy-policy">its privacy policy</a>.</p>
+<p>The <strong>Classify</strong> button in the digest sorts downloaded mail that your rules leave open. It first says how many emails will be sent, and it sends nothing until you agree. Only the sender and subject are sent, over encrypted connections, to TypeSafe AI's Jev API and then to Anthropic, through the Claude Code app and your own Claude account. An email that may contain hidden instructions for an AI is not sent to Anthropic. Their answers only choose the group in which freshbot shows the email, its urgency and a suggested action. freshbot does nothing with a suggestion until you press its button.</p>
 <h2>AI and machine learning</h2>
 <p>freshbot does not use data from Google Workspace APIs to develop, improve or train non-personalized AI or machine learning models.</p>
 <h2>Human access</h2>
